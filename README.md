@@ -66,7 +66,7 @@ Maryland law, like the laws of nature, acknowledges that certain events are beyo
 **Conclusion: The Evidence Found in 2025**
 ------------------------------------------
 
-We are bringing this history to the courts. We are showing that the **Founding Fathers** wrote these laws in consultation with their **Native OGs**. We are not asking for permission to defend ourselves; we are citing the original charter of this land.
+We are bringing this history to the courts. We are showing that the **Founding Fathers** wrote these laws in consultation with their **Native Leaders**. We are not asking for permission to defend ourselves; we are citing the original charter of this land.
 
 In Maryland, as in the rest of America, we do not choose between evils. We follow the colors of the sky, we honor the cross of our faith, and we execute the will of the Creator to protect the innocent.
 
