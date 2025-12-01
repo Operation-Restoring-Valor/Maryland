@@ -9,7 +9,7 @@ History is written by the victors, but **Law** is written by the rightful owners
 
 In Maryland, we find the convergence of the Ancient World and the New World. It is here that we establish our most powerful historical argument: **America was a nation with solid laws long before the British colonies arrived.**
 
-Under **Operation Restoring Valor**, we assert that the roots of this nation are not colonial, but **Native and Divine**. We stand with the **American Indian Movement (AIM)** and the First Nation OGs to reclaim the narrative of our defense.
+Under **Operation Restoring Valor**, we assert that the roots of this nation are not colonial, but **Native and Divine**. We stand with the **American Indian Movement (AIM)** and the First Nations to continue the narrative of our defense.
 
 **The Flag of Maryland: The Colors of Ancient Navigation**
 ----------------------------------------------------------
